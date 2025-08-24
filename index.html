@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Presentation</title>
+ <style>
+    body {
+      margin: 0;
+      font-family: Poppins, sans-serif;
+      background: #f9f9f9;
+    }
+    .fallback-message {
+      background: #222;
+      color: white;
+      padding: 10px;
+      text-align: center;
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 999;
+    }
+    .step {
+      width: 800px;
+      height: 500px;
+      padding: 20px;
+      box-sizing: border-box;
+      border-radius: 12px;
+      background: white;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+    #train {
+      background:linear-gradient(rgba(255,255,255,0.6), rgba(255,255,255,0.6)),
+                 url("assets/img1.jpg") no-repeat center center;
+      background-size: cover;
+      color: black;      
+    }
+  </style>
+</head>
+<body class="impress-not-supported">
+ <div class="fallback-message">
+    Your browser doesn’t support the 3D features needed for this presentation.
+  </div>
+
+ <div id="impress">
+   <div id="overview" class="step" data-x="0" data-y="0" data-scale="2" style="background-color:gold">
+      <h1>Helooo</h1>
+      <p>Ohhkk thoda inappropriate greeting regarding current situation but yrrr I seriously miss youu. 5 ghante bhi nhi hue dhang se and already mai depressed aatma hu.</p>
+<p>Bhaii , sorryy yrrr nhi bolna chahiye tha mujhe uss samein. Theek hain , hum dono ke different opinions hain , but mujhe just uss samein nhi bolna chahiye tha, aap already gussa thi and maine aur krdiya </p>
+ <p> sowwyyyy 🥺🥺. Smjhna chahiye tha mujhko , sorryyy</p> 
+<p> plejjj maan jao 👉👈🥺</p>
+      <p>(btw click kro slide pr)</p>
+    </div>
+
+   <div id="train" class="step" data-x="1200" data-y="0" data-rotate="2">
+      <h2>sowwyy na</h2>
+      <p>Sorryyy jiii hurt kiya aapko aaj phirse and phir phone switch off krke rkh diya</p>
+<p> sowwyyyy 🥺</p> <p> humari itni ladai hoti hain , sb meri vajah se , sorryyy</p>
+<p> Ik kaafi late mana rhi hu but 3 saal baad programming krne ka nateeja(bahut slow kr paa rhi hu )</p>
+<p> Idk aap maan jaogi ya nhii but iss baar instead of ek video , uhh jo bhi hain yeh , yeh banakr bhej rhi hu </p> 
+    </div>
+
+   <div id="3rd-page" class="step" data-x="2400" data-y="200" data-rotate="-3" style="background-color:cyan">
+
+   <p>And aisa jo aapko lgta hain vaisa bilkul nhi hain. Kitni baar aapke liye lad jaati hu. And jo bhi argue krti hu koshish krti hu texts pr kru , sbke saamne nhii becuz its ....</p>
+<p> Us against the Whole World </p>
+<p> ksm se aisa bilkul nhi hain ki mujhe hamesha aapko glt prove krna hota hain , seriously yrr idk even know tumko yeh kyu lgta hain.Haan Ik I argue bahut isiliye toh lawyer ban rhi hu but aapko glt prove krna kbhi mera goal nhi hota, ksm se </p>
+ </div>
+<div id="4th-page" class="step" data-x="3400" data-y="300" data-rotate="-3">
+<img src="assets\img2.jpg" alt="image" width="100%" height="100%">
+</div>
+<div id="5th-page" class="step" data-x="4800" data-y="500" data-rotate="-7" style="background: linear-gradient(to right, gold, pink);
+            width: 300;">
+  
+  <h2 style="color: white; text-shadow: 2px 2px 4px black;">
+</h2>
+<p> Ab toh maan jao plejjj (music baja btw ??)(if nhiii toh click kro kahi bhi )</p>
+<p> maan jao na plejjjjj 🥺🥺🥺🥺🥺👉👈</p>
+<p> ALABUUUUU SOOO MUCHHHHH 🫶🫶🫰💋😘😘✨💋🫶💘✨😘</p>
+<p> Ik aur better ho skta thi, but aapko manane ke liye already bahut late huuuu toh plejj bear with me </p>
+</div>
+ <audio id="bgmusic" src="assets/audio.mp3" loop preload="auto"></audio>
+
+ <script src="https://cdn.jsdelivr.net/gh/impress/impress.js@2.0.0/js/impress.js"></script>
+ <script>
+   impress().init();
+
+   const bgmusic = document.getElementById("bgmusic");
+   bgmusic.volume = 0.8;
+
+   // play music + go to next slide on click
+   document.addEventListener("click", function() {
+     if (bgmusic.paused) bgmusic.play();
+     impress().next();
+   });
+ </script>
+</body>
+</html>
+
+
